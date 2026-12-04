@@ -1,0 +1,11 @@
+{
+  "name": "rostido",
+  "version": "1.0.0",
+  "description": "Schedule social media posts, answer comments and DMs, and read analytics across 15+ platforms with Rostido.",
+  "mcpServers": {
+    "rostido": {
+      "httpUrl": "https://rostido.com/api/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

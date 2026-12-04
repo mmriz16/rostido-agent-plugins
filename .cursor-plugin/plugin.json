@@ -1,0 +1,14 @@
+{
+  "name": "rostido",
+  "displayName": "Rostido",
+  "version": "1.0.0",
+  "description": "Schedule social media posts, answer comments and DMs, and read analytics across 15+ platforms.",
+  "author": { "name": "PT Rostido Teknologi Indonesia", "email": "support@rostido.com" },
+  "homepage": "https://rostido.com/docs/mcp",
+  "repository": "https://github.com/mmriz16/rostido-agent-plugins",
+  "license": "MIT-0",
+  "logo": "assets/logo.png",
+  "keywords": ["social media", "scheduling", "instagram", "tiktok", "youtube", "linkedin", "comments", "analytics"],
+  "category": "productivity",
+  "mcpServers": "./mcp.json"
+}

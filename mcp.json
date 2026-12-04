@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rostido": {
+      "type": "http",
+      "url": "https://rostido.com/api/mcp"
+    }
+  }
+}
