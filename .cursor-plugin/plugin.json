@@ -7,7 +7,7 @@
   "homepage": "https://rostido.com/docs/mcp",
   "repository": "https://github.com/mmriz16/rostido-agent-plugins",
   "license": "MIT-0",
-  "logo": "assets/logo.png",
+  "logo": "assets/logo-plate.png",
   "keywords": ["social media", "scheduling", "instagram", "tiktok", "youtube", "linkedin", "comments", "analytics"],
   "category": "productivity",
   "mcpServers": "./mcp.json"
