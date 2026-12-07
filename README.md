@@ -12,7 +12,15 @@ It uses streamable HTTP and OAuth sign-in with your Rostido account (no API key)
 
 ## Install
 
-**Gemini CLI**
+**Google Antigravity** (app, IDE or CLI): install "Rostido" from the Antigravity Marketplace, or
+
+```
+agy plugin install https://github.com/mmriz16/rostido-agent-plugins
+```
+
+Then sign in to Rostido when Antigravity opens the OAuth page.
+
+**Gemini CLI** (organizations on Gemini Code Assist only; Google retired it for individual accounts on 18 June 2026)
 
 ```
 gemini extensions install https://github.com/mmriz16/rostido-agent-plugins
@@ -42,6 +50,7 @@ clawhub install rostido
 
 | Path | For |
 |---|---|
+| `.antigravity-plugin/plugin.json`, `mcp_config.json`, `assets/logo.png` | Google Antigravity plugin |
 | `gemini-extension.json`, `GEMINI.md` | Gemini CLI extension |
 | `.cursor-plugin/plugin.json`, `mcp.json`, `assets/logo.png` | Cursor plugin |
 | `skills/rostido/SKILL.md` | Agent skill (Hermes, OpenClaw/ClawHub, any SKILL.md client) |

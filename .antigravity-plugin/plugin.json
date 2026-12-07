@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "rostido",
+  "displayName": "Rostido",
+  "description": "Schedule and publish posts, reply to comments and DMs, and read analytics across Instagram, TikTok, YouTube, LinkedIn, X and 10+ more networks.",
+  "version": "1.0.0",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Schedule this post to Instagram and LinkedIn for tomorrow at 9am",
+    "Show my unanswered comments from this week and draft replies",
+    "Which of my posts got the most engagement last month?"
+  ],
+  "author": { "name": "PT Rostido Teknologi Indonesia", "email": "support@rostido.com", "url": "https://rostido.com" },
+  "homepage": "https://rostido.com/docs/mcp",
+  "repository": "https://github.com/mmriz16/rostido-agent-plugins",
+  "license": "MIT-0",
+  "keywords": ["social-media", "scheduling", "instagram", "tiktok", "youtube", "linkedin", "comments", "analytics"]
+}
