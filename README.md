@@ -28,7 +28,7 @@ gemini extensions install https://github.com/mmriz16/rostido-agent-plugins
 
 **Cursor**: install "Rostido" from the Cursor Marketplace, or add `mcp.json` to your Cursor MCP settings.
 
-**Hermes Agent**
+**Hermes Agent**: the `hermes/` folder is a Hermes plugin package (submitted to the Hermes plugin catalog). Or set it up by hand:
 
 ```
 hermes mcp add rostido --url https://rostido.com/api/mcp --auth oauth
@@ -53,6 +53,7 @@ clawhub install rostido
 | `.antigravity-plugin/plugin.json`, `mcp_config.json`, `assets/logo.png` | Google Antigravity plugin |
 | `gemini-extension.json`, `GEMINI.md` | Gemini CLI extension |
 | `.cursor-plugin/plugin.json`, `mcp.json`, `assets/logo.png` | Cursor plugin |
+| `hermes/` | Hermes Agent plugin (plugin.json + mcp.json + skill) |
 | `skills/rostido/SKILL.md` | Agent skill (Hermes, OpenClaw/ClawHub, any SKILL.md client) |
 
 ## Support
