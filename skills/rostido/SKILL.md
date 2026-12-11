@@ -39,6 +39,7 @@ If the tools are missing, tell the user to connect the server first. If a call s
 | Direct messages | `list_conversations`, `get_conversation`, `send_message` |
 | Comment → DM rules | `list_dm_rules`, `create_dm_rule`, `set_dm_rule_active`, `delete_dm_rule` |
 | Performance | `get_analytics` |
+| Plan and quota (posts, accounts, AI, clip credits this month) | `get_usage` |
 | Local files | `create_upload_link`, then `curl -T <file> "<uploadUrl>"` and pass the returned path in `mediaUrls` |
 | Auto Clip (long video → short clips) | `list_clip_projects`, `create_clip_project`, `get_clip_project`, `generate_clips`, `list_clips`, `get_clip_video_url`, `publish_clips`, `get_clip_library`, `get_clip_credits` |
 
@@ -52,6 +53,7 @@ If the tools are missing, tell the user to connect the server first. If a call s
 6. Instagram and Facebook DMs can only be answered within 24 hours of the person's last message.
 7. `delete_post` removes the post from Rostido only, not from a platform where it was already published. Say so before deleting.
 8. `generate_clips` spends Auto Clip credits. Check `get_clip_credits`, tell the user, and wait for a yes before running it. A run takes minutes: poll `get_clip_project` until it is `rendered` or `failed`.
+9. Before scheduling or publishing many posts or clips at once, check `get_usage`. Drafts don't count toward the monthly post quota; if a call fails over quota, tell the user how many posts are left and that a bigger plan raises it.
 
 ## Examples
 

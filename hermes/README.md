@@ -35,6 +35,7 @@ mcp_servers:
 | Direct messages | `list_conversations`, `get_conversation`, `send_message` |
 | Comment → DM rules | `list_dm_rules`, `create_dm_rule`, `set_dm_rule_active`, `delete_dm_rule` |
 | Analytics | `get_analytics` |
+| Plan and quota | `get_usage` |
 | Upload a local file | `create_upload_link` |
 | Auto Clip (long video → short clips) | `list_clip_projects`, `create_clip_project`, `get_clip_project`, `generate_clips`, `list_clips`, `get_clip_video_url`, `publish_clips`, `get_clip_library`, `get_clip_credits` |
 
