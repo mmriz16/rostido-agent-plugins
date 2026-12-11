@@ -42,7 +42,7 @@ mcp_servers:
 
 - Every tool call goes to Rostido's hosted server (rostido.com) and acts on the signed-in user's Rostido account. The tool set is served by that server at runtime.
 - Published and scheduled posts go out to the social accounts the user connected at rostido.com. `reply_to_comment` and `send_message` reply from those accounts, `hide_comment` hides comments, and an active Comment → DM rule sends DMs automatically on Instagram and Facebook.
-- `generate_clips` spends Auto Clip credits from the user's Rostido balance. `publish_clips` schedules or publishes clips to the connected accounts like `create_post`.
+- `generate_clips` spends Auto Clip credits from the user's Rostido balance. `publish_clips` saves clips as draft posts, or with `publishNow` publishes them to the connected accounts.
 - `create_upload_link` returns a one-time URL; a file uploaded to it is stored on Rostido's servers so it can be posted.
 - `delete_post` removes a post from Rostido only, not from a platform where it was already published.
 - The package marks the server **untrusted**, so Hermes asks before every tool call, read-only ones included, and refuses them in unattended runs. On Hermes before v1.0.0 this holds only once you add `trust: untrusted` to the config entry as shown under Install.
