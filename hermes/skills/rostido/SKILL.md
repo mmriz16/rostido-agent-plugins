@@ -39,7 +39,7 @@ If the tools are missing, tell the user to connect the server first. If a call s
 ## Rules
 
 1. Always call `list_accounts` first and use its ids. Never guess an account id. If the user names a platform that is not connected, say so and point them to rostido.com to connect it.
-2. **Nothing goes public without a yes.** Before `create_post` with `scheduledFor` or `publishNow`, `reply_to_comment`, `send_message`, `hide_comment`, `create_dm_rule`, `create_youtube_playlist` or `publish_clips` with `publishNow`, show the user the exact text, accounts and time and wait for their confirmation. Drafts (no time, no `publishNow`) need no confirmation.
+2. **Nothing goes public without a yes.** Before `create_post` with `scheduledFor` or `publishNow`, `reply_to_comment`, `send_message`, `hide_comment`, `create_dm_rule`, `create_youtube_playlist` or `publish_clips` with `scheduledFor` or `publishNow`, show the user the exact text, accounts and time and wait for their confirmation. Drafts (no time, no `publishNow`) need no confirmation.
 3. Times are ISO 8601 with a timezone. Convert the user's local time; ask if the timezone is unclear.
 4. TikTok: never invent privacy or interaction settings. Read them with `get_tiktok_creator_info` and ask the user.
 5. Media must be public `https://` URLs (or `/uploads/…` paths from Rostido). X and Bluesky take up to 4 images; YouTube uses only the first item.
