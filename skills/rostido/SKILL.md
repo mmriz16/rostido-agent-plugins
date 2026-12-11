@@ -1,7 +1,7 @@
 ---
 name: rostido
-description: Schedule and publish social media posts, reply to comments and DMs, run Comment → DM rules and read analytics across Instagram, Facebook, TikTok, YouTube, X, LinkedIn, Threads, Bluesky, Mastodon and more, through the Rostido MCP server.
-version: 1.0.0
+description: Schedule and publish social media posts, turn long videos into short clips with Auto Clip, reply to comments and DMs, run Comment → DM rules and read analytics across Instagram, Facebook, TikTok, YouTube, X, LinkedIn, Threads, Bluesky, Mastodon and more, through the Rostido MCP server.
+version: 1.1.0
 author: PT Rostido Teknologi Indonesia
 homepage: https://rostido.com/docs/mcp
 metadata:
