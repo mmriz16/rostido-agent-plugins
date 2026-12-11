@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "rostido",
   "version": "1.0.0",
-  "description": "Schedule and publish social media posts, answer comments and DMs, run Comment → DM rules and read analytics across Instagram, Facebook, TikTok, YouTube, X, LinkedIn, Threads, Bluesky, Mastodon and more, through Rostido's hosted MCP server. OAuth sign-in, no API key; needs the Rostido Pro plan and one command after install: hermes mcp add rostido --url https://rostido.com/api/mcp --auth oauth",
+  "description": "Schedule and publish social media posts, answer comments and DMs, run Comment → DM rules and read analytics across Instagram, Facebook, TikTok, YouTube, X, LinkedIn, Threads, Bluesky, Mastodon and more, through Rostido's hosted MCP server. OAuth sign-in, no API key; needs the Rostido Pro plan and one command after install: hermes mcp add rostido --url https://rostido.com/api/mcp --auth oauth (on Hermes before v1.0.0, then add trust: untrusted under mcp_servers.rostido in ~/.hermes/config.yaml to keep the approval prompt)",
   "author": {
     "name": "PT Rostido Teknologi Indonesia",
     "url": "https://rostido.com"

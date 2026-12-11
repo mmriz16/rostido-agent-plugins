@@ -14,7 +14,7 @@ Rostido is a social media scheduler. Its remote MCP server lets you act on the s
 
 Server: `https://rostido.com/api/mcp` (streamable HTTP). Sign-in is OAuth with a Rostido account; no API key is needed. MCP access needs the Rostido **Pro** plan.
 
-- Hermes: `hermes mcp add rostido --url https://rostido.com/api/mcp --auth oauth`, then `hermes mcp login rostido`
+- Hermes: `hermes mcp add rostido --url https://rostido.com/api/mcp --auth oauth`. On Hermes before v1.0.0, then add `trust: untrusted` under `mcp_servers.rostido` in `~/.hermes/config.yaml` (the entry that command writes replaces the package's untrusted setting, and without it tools run without asking). Then `hermes mcp login rostido`
 - OpenClaw: `openclaw mcp set rostido '{"url":"https://rostido.com/api/mcp","transport":"streamable-http","auth":"oauth"}'`, then `openclaw mcp login rostido`
 - Other clients: https://rostido.com/docs/mcp
 

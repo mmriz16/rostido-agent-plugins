@@ -14,6 +14,16 @@ hermes mcp add rostido --url https://rostido.com/api/mcp --auth oauth
 
 The last command opens the browser to sign in with your Rostido account (OAuth, no API key). MCP access needs the Rostido **Pro** plan. Sign out with `hermes mcp logout rostido`.
 
+**Hermes before v1.0.0: keep the approval prompt.** `hermes mcp add` writes its own `mcp_servers.rostido` entry to `~/.hermes/config.yaml`, and on those versions that entry replaces this package's `trust: untrusted`, so tools would run without asking. Add the trust line to the entry right after the command above, so it reads:
+
+```yaml
+mcp_servers:
+  rostido:
+    url: https://rostido.com/api/mcp
+    auth: oauth
+    trust: untrusted
+```
+
 ## What it can do
 
 | Need | Tools |
@@ -31,7 +41,7 @@ The last command opens the browser to sign in with your Rostido account (OAuth, 
 - Every tool call goes to Rostido's hosted server (rostido.com) and acts on the signed-in user's Rostido account. The tool set is served by that server at runtime.
 - Published and scheduled posts go out to the social accounts the user connected at rostido.com. `reply_to_comment` and `send_message` reply from those accounts, `hide_comment` hides comments, and an active Comment → DM rule sends DMs automatically on Instagram and Facebook.
 - `delete_post` removes a post from Rostido only, not from a platform where it was already published.
-- The package marks the server **untrusted**, so Hermes asks before every tool the server does not mark read-only and refuses them in unattended runs.
+- The package marks the server **untrusted**, so Hermes asks before every tool call, read-only ones included, and refuses them in unattended runs. On Hermes before v1.0.0 this holds only once you add `trust: untrusted` to the config entry as shown under Install.
 - OAuth tokens are stored by Hermes (`~/.hermes/mcp-tokens/rostido.json`). No telemetry.
 
 Docs: https://rostido.com/docs/mcp · Privacy: https://rostido.com/privacy
